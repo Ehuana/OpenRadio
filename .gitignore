@@ -1,0 +1,7 @@
+audio/
+pages-dist/
+.commandcode/
+.DS_Store
+node_modules/
+.env
+*.log

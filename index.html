@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08080c">
+  <title>OpenRadio — Live Web Radio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <img id="backdrop" class="ambient__image" alt="">
+    <div class="ambient__scrim"></div>
+  </div>
+
+  <main class="radio">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">OpenRadio</span>
+      </div>
+      <div class="live-status" role="group" aria-label="Live status">
+        <span class="live-badge" aria-hidden="true">
+          <span class="live-dot"></span>
+          LIVE
+        </span>
+        <time id="clock" class="clock">--:--:--</time>
+      </div>
+    </header>
+
+    <section class="stage">
+      <div class="artwork">
+        <img id="cover" class="artwork__img" alt="" width="640" height="640">
+      </div>
+
+      <div class="station">
+        <p class="kicker">Live station</p>
+        <h1 id="stationName" class="station__title">Loading…</h1>
+        <p class="track">
+          <span class="track__label">On air</span>
+          <span id="trackTitle" class="track__title" aria-live="polite" aria-atomic="true">Live Broadcast</span>
+        </p>
+        <p class="station__meta">
+          <span>24/7 live broadcast</span>
+          <span class="meta-dot" aria-hidden="true">·</span>
+          <span id="livePos">--:-- / --:--</span>
+        </p>
+        <p id="status" class="status" role="status">Loading manifest…</p>
+      </div>
+    </section>
+
+    <section class="transport" aria-label="Playback controls">
+      <button id="prev" class="transport__btn" type="button" aria-label="Previous station">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 5h2v14H6z"/>
+          <path d="M20 5v14l-10-7z"/>
+        </svg>
+      </button>
+
+      <button id="playPause" class="transport__btn transport__btn--primary" type="button" aria-label="Play" aria-pressed="false">
+        <svg class="icon icon--play" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+        <svg class="icon icon--pause" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="6" y="5" width="4" height="14" rx="1"/>
+          <rect x="14" y="5" width="4" height="14" rx="1"/>
+        </svg>
+      </button>
+
+      <button id="next" class="transport__btn" type="button" aria-label="Next station">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18 5h-2v14h2z"/>
+          <path d="M4 5v14l10-7z"/>
+        </svg>
+      </button>
+
+      <div class="volume">
+        <svg class="volume__icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 9v6h4l5 4V5L8 9H4z"/>
+          <path d="M16.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <input id="volume" class="volume__slider" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume">
+      </div>
+    </section>
+
+    <div id="playbackError" class="playback-error" role="alert" hidden>
+      <span id="playbackErrorText" class="playback-error__text">This station could not be played.</span>
+      <button id="retryPlayback" class="playback-error__retry" type="button">Retry</button>
+    </div>
+
+    <nav class="strip-wrap" aria-label="Stations">
+      <div id="stationStrip" class="strip"></div>
+    </nav>
+
+    <p id="hint" class="hint" hidden>Autoplay is blocked. Press Play or choose a station to start listening.</p>
+  </main>
+
+  <audio id="player" preload="auto" loop></audio>
+  <script src="app.js"></script>
+</body>
+</html>

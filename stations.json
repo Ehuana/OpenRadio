@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Midnight Lo-Fi",
+    "audio": "https://example.com/audio/midnight-lo-fi.webm",
+    "cover": "./covers/midnight-lofi.svg",
+    "duration": 3600,
+    "offset": 0
+  },
+  {
+    "id": 2,
+    "name": "Synthwave FM",
+    "audio": "https://example.com/audio/synthwave-fm.webm",
+    "cover": "./covers/synthwave-fm.svg",
+    "duration": 5400,
+    "offset": 1800
+  },
+  {
+    "id": 3,
+    "name": "Daybreak Signals",
+    "audio": "https://example.com/audio/daybreak-signals.webm",
+    "cover": "./covers/daybreak-signals.svg",
+    "duration": 7200,
+    "offset": 3600
+  }
+]

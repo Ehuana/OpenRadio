@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Daybreak Signals</title>
+  <desc id="desc">Abstract sunrise cover with layered arcs and a warm horizon.</desc>
+  <defs>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#172554"/>
+      <stop offset="0.55" stop-color="#7c2d12"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#dawn)"/>
+  <circle cx="300" cy="350" r="106" fill="url(#sun)"/>
+  <path d="M90 380 A210 210 0 0 1 510 380" fill="none" stroke="#fed7aa" stroke-width="5" opacity="0.75"/>
+  <path d="M140 400 A160 160 0 0 1 460 400" fill="none" stroke="#fdba74" stroke-width="4" opacity="0.7"/>
+  <path d="M190 420 A110 110 0 0 1 410 420" fill="none" stroke="#fb923c" stroke-width="3" opacity="0.65"/>
+  <path d="M0 430 H600 V600 H0 Z" fill="#111827" opacity="0.72"/>
+  <text x="52" y="500" fill="#fff7ed" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="46" font-weight="700">Daybreak Signals</text>
+  <text x="52" y="550" fill="#fed7aa" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" letter-spacing="5">LIVE WEB RADIO</text>
+</svg>

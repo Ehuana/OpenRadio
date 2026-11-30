@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Synthwave FM</title>
+  <desc id="desc">Abstract retro cover with a striped sun, horizon, and perspective grid.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#120b2e"/>
+      <stop offset="0.62" stop-color="#4c1d95"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#sky)"/>
+  <circle cx="300" cy="238" r="112" fill="url(#sun)"/>
+  <rect x="188" y="250" width="224" height="8" fill="#4c1d95" opacity="0.55"/>
+  <rect x="188" y="274" width="224" height="8" fill="#4c1d95" opacity="0.55"/>
+  <rect x="188" y="298" width="224" height="8" fill="#4c1d95" opacity="0.55"/>
+  <rect x="0" y="360" width="600" height="240" fill="#090312"/>
+  <path d="M0 360 H600" stroke="#22d3ee" stroke-width="4"/>
+  <path d="M300 360 L120 600 M300 360 L248 600 M300 360 L352 600 M300 360 L480 600" stroke="#22d3ee" stroke-width="2" opacity="0.55"/>
+  <path d="M0 420 H600 M0 474 H600 M0 522 H600 M0 564 H600" stroke="#22d3ee" stroke-width="1.5" opacity="0.35"/>
+  <text x="52" y="500" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="700">Synthwave FM</text>
+  <text x="52" y="550" fill="#67e8f9" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" letter-spacing="5">LIVE WEB RADIO</text>
+</svg>
